@@ -22,7 +22,7 @@
 ### Contact Me
 
 <p align="center">
-  <a href="https://discord.com/users/snibesto"><img src="https://img.shields.io/badge/Discord-Snibesto-5865F2?style=for-the-badge&logo=discord&logoColor=white&border-radius=8" /></a>
+  <a href="https://discord.com/users/marihuanosrase"><img src="https://img.shields.io/badge/Discord-marihuanosrase-5865F2?style=for-the-badge&logo=discord&logoColor=white&border-radius=8" /></a>
 </p>
 
 ---
